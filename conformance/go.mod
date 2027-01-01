@@ -1,6 +1,6 @@
 module github.com/opencontainers/distribution-spec/conformance
 
-go 1.17
+go 1.25.0
 
 require (
 	github.com/bloodorangeio/reggie v0.6.1
@@ -16,9 +16,9 @@ require (
 	github.com/go-resty/resty/v2 v2.7.0 // indirect
 	github.com/mitchellh/mapstructure v1.5.0 // indirect
 	github.com/nxadm/tail v1.4.8 // indirect
-	golang.org/x/net v0.8.0 // indirect
-	golang.org/x/sys v0.6.0 // indirect
-	golang.org/x/text v0.8.0 // indirect
+	golang.org/x/net v0.55.0 // indirect
+	golang.org/x/sys v0.45.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 	gopkg.in/tomb.v1 v1.0.0-20141024135613-dd632973f1e7 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
 )
